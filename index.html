@@ -298,7 +298,7 @@ footer a{color:#fff}
         <div class="price" data-mensal="174.90" data-trimestral="503.70" data-semestral="975.96"><span class="v">R$ 174,90</span><small>/mês</small></div>
         <p class="when"><span class="tot">Cobrança mensal</span><span class="save"></span></p>
         <ul><li>Planilha individual no app Pulse360</li><li>Treinos enviados ao relógio Garmin, ou estruturados para esteira</li><li>Anamnese e videochamada inicial de 30 minutos</li><li>Ajustes semanais e mensais inclusos</li><li>Estratégia de prova como adicional</li></ul>
-        <a class="btn ghost" href="#contato">Quero este</a>
+        <a class="btn ghost" href="https://www.asaas.com/000/c/nf67l7ocu09oajbe" data-link-mensal="https://www.asaas.com/000/c/nf67l7ocu09oajbe" target="_blank" rel="noopener">Quero este</a>
       </div>
       <div class="plan hi">
         <h3>Corrida + Força</h3>
@@ -396,6 +396,7 @@ document.querySelectorAll('.plan .price').forEach(el=>{
 const m=meses[p],tot=+el.dataset[p],men=+el.dataset.mensal,plan=el.closest('.plan');
 el.querySelector('.v').textContent=brl(c2(tot/m));
 plan.querySelector('.tot').textContent=m===1?'Cobrança mensal':brl(tot)+' em até '+m+'x de '+brl(c2(tot/m))+' sem juros';
+const a=plan.querySelector('a.btn'),u=a.dataset['link'+p[0].toUpperCase()+p.slice(1)];if(u){a.href=u;a.target='_blank';a.rel='noopener'}else{a.href='#contato';a.removeAttribute('target')}
 plan.querySelector('.save').textContent=m===1?'':'Economize '+brl(c2(men*m-tot));
 })};
 bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.p)));
