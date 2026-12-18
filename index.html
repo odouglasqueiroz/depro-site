@@ -117,6 +117,7 @@ ul.ck li::before{content:"";position:absolute;left:4px;top:17px;width:12px;heigh
 .plan .price small{font-family:Barlow,sans-serif;font-style:normal;font-size:18px;font-weight:600;color:var(--mute);margin-left:2px}
 .save{display:inline-block;background:var(--track);color:var(--onor);font-weight:700;font-style:italic;font-size:14px;padding:2px 12px;margin-left:6px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
 .save:empty{display:none}
+.plan .buy{margin-top:auto}.plan .buy .btn{margin-top:0}.rec{font-size:14px;line-height:1.45;color:var(--mute);margin:0 0 12px}.once{display:block;text-align:center;margin-top:10px;font-size:15px;color:inherit;text-decoration:underline;text-underline-offset:3px}.rec[hidden],.once[hidden]{display:none}
 .addon .price small{font-family:Barlow,sans-serif;font-size:16px;font-weight:600;color:#c9c6c0;margin-left:4px}
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:24px}
 @media(max-width:700px){.team{grid-template-columns:1fr}}
@@ -298,7 +299,11 @@ footer a{color:#fff}
         <div class="price" data-mensal="174.90" data-trimestral="503.70" data-semestral="975.96"><span class="v">R$ 174,90</span><small>/mês</small></div>
         <p class="when"><span class="tot">Cobrança mensal</span><span class="save"></span></p>
         <ul><li>Planilha individual no app Pulse360</li><li>Treinos enviados ao relógio Garmin, ou estruturados para esteira</li><li>Anamnese e videochamada inicial de 30 minutos</li><li>Ajustes semanais e mensais inclusos</li><li>Estratégia de prova como adicional</li></ul>
-        <a class="btn ghost" href="https://www.asaas.com/000/c/nf67l7ocu09oajbe" data-link-mensal="https://www.asaas.com/000/c/nf67l7ocu09oajbe" target="_blank" rel="noopener">Quero este</a>
+        <div class="buy">
+          <p class="rec">Assinatura mensal: mais praticidade, a mensalidade é cobrada sozinha todo mês no cartão, sem você precisar pagar de novo. Para cancelar, é só avisar até 7 dias antes da próxima cobrança.</p>
+          <a class="btn ghost" href="https://www.asaas.com/000/c/q8uxtf9bq03p1llz" data-link-mensal="https://www.asaas.com/000/c/q8uxtf9bq03p1llz" target="_blank" rel="noopener">Quero este</a>
+          <a class="once" href="https://www.asaas.com/000/c/nf67l7ocu09oajbe" target="_blank" rel="noopener">ou pague só 1 mês, sem renovação</a>
+        </div>
       </div>
       <div class="plan hi">
         <h3>Corrida + Força</h3>
@@ -397,6 +402,7 @@ const m=meses[p],tot=+el.dataset[p],men=+el.dataset.mensal,plan=el.closest('.pla
 el.querySelector('.v').textContent=brl(c2(tot/m));
 plan.querySelector('.tot').textContent=m===1?'Cobrança mensal':brl(tot)+' em até '+m+'x de '+brl(c2(tot/m))+' sem juros';
 const a=plan.querySelector('a.btn'),u=a.dataset['link'+p[0].toUpperCase()+p.slice(1)];if(u){a.href=u;a.target='_blank';a.rel='noopener'}else{a.href='#contato';a.removeAttribute('target')}
+plan.querySelectorAll('.rec,.once').forEach(e=>e.hidden=m!==1);
 plan.querySelector('.save').textContent=m===1?'':'Economize '+brl(c2(men*m-tot));
 })};
 bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.p)));
