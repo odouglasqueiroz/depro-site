@@ -126,6 +126,10 @@ ul.ck li::before{content:"";position:absolute;left:4px;top:17px;width:12px;heigh
 .coach h3{margin-bottom:.2em}
 .coach p{margin:0 0 .5em}
 .about{background:var(--panel)}
+.coach .foto{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.coach .cref{font-weight:600;color:var(--orink)}
+.coach ul.cursos{margin:0 0 .6em;padding-left:18px;font-size:15px;color:var(--mute)}
+.coach ul.cursos li{margin:3px 0}
 .photo{aspect-ratio:4/5;border-radius:20px;background:repeating-linear-gradient(135deg,var(--line) 0 12px,transparent 12px 24px);border:2px dashed var(--mute);display:grid;place-items:center;text-align:center;padding:20px;color:var(--mute);font-weight:600;max-width:360px}
 details{border-top:1px solid var(--line);padding:16px 0}
 details:last-child{border-bottom:1px solid var(--line)}
@@ -346,20 +350,35 @@ footer a{color:#fff}
     <p class="lead">Os treinadores da DEPro Assessoria Esportiva. Douglas também criou o Pulse360, o app onde ficam os treinos.</p>
     <div class="team">
       <div class="coach">
-        <div class="photo">Foto de Douglas Queiroz</div>
+        <img class="foto" src="douglas.jpg" width="600" height="750" alt="Douglas Queiroz, treinador da DEPro, de braços cruzados na academia" loading="lazy">
         <div>
           <h3>Douglas Queiroz</h3>
-          <p><span class="tbd">CREF</span></p>
-          <p><span class="tbd">Formação</span></p>
+          <p class="cref">CREF 033628-G/PR</p>
+          <p><b>Formação:</b> Educação Física (UNICESUMAR) e pós-graduação em Fisiologia do Exercício (UNICESUMAR).</p>
+          <ul class="cursos">
+            <li>Certified Functional Strength Coach (CFSC)</li>
+            <li>Capacitação em Treinamento Funcional (FNP) e palestrante do curso FNP</li>
+            <li>Planejamento e Treinamento para Corredores</li>
+            <li>Periodização do Treinamento Esportivo</li>
+            <li>Summit Internacional de Performance</li>
+          </ul>
           <p><span class="tbd">História em 2 ou 3 frases</span></p>
         </div>
       </div>
       <div class="coach">
-        <div class="photo">Foto de Everton</div>
+        <img class="foto" src="everton.jpg" width="600" height="750" alt="Everton Dena, treinador da DEPro, de braços cruzados na academia" loading="lazy">
         <div>
-          <h3>Everton</h3>
-          <p><span class="tbd">CREF</span></p>
-          <p><span class="tbd">Formação</span></p>
+          <h3>Everton Dena</h3>
+          <p class="cref">CREF 037398-G/PR</p>
+          <p><b>Formação:</b> Educação Física (UNINGÁ).</p>
+          <ul class="cursos">
+            <li>Certificação Internacional de Weightlifting</li>
+            <li>Clínica e oficina prática de Levantamento de Peso Olímpico (LPO)</li>
+            <li>Capacitação em Treinamento Funcional</li>
+            <li>Periodização do Treinamento Esportivo</li>
+            <li>Planejamento e Treinamento para Alta Performance</li>
+            <li>Workshop do Método Pilates</li>
+          </ul>
           <p><span class="tbd">História em 2 ou 3 frases</span></p>
         </div>
       </div>
@@ -393,7 +412,7 @@ footer a{color:#fff}
 
 <footer class="band">
   <div class="wrap">
-    <span>DEPro Assessoria Esportiva · Corrida e força · <span class="tbd">CREF dos treinadores</span></span>
+    <span>DEPro Assessoria Esportiva · Corrida e força · CREF 033628-G/PR (Douglas) e 037398-G/PR (Everton)</span>
     <a href="#acesso">Acesso do aluno ao Pulse360</a>
   </div>
 </footer>
