@@ -169,6 +169,15 @@ footer a{color:#fff}
 .photo{border-radius:8px}
 .flow div{border-radius:8px}
 .per small{font-size:.78em;font-style:normal;font-weight:600;opacity:.85;margin-left:3px}
+/* Depoimentos */
+.depos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;margin-top:24px;align-items:start}
+.depo{margin:0;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--track);border-radius:8px;padding:clamp(18px,3vw,24px);display:flex;flex-direction:column;gap:14px}
+.depo blockquote{margin:0;font:italic 700 clamp(22px,2.6vw,26px)/1.15 "Barlow Condensed",sans-serif}
+.depo blockquote p{margin:0}
+.depo .print{display:block;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#0b0c0d}
+.depo .print img{display:block;width:100%;height:auto}
+.depo figcaption{font-size:15px;color:var(--mute)}
+.depo figcaption b{color:var(--ink)}
 @media(max-width:600px){
   html{scroll-padding-top:118px}
   nav .wrap{gap:8px 12px;padding-top:8px;padding-bottom:6px}
@@ -199,6 +208,7 @@ footer a{color:#fff}
       <a href="#como">Como funciona</a>
       <a href="#planos">Planos</a>
       <a href="#sobre">Treinadores</a>
+      <a href="#depoimentos">Depoimentos</a>
     </div>
     <a class="btn ghost small" href="#acesso" id="nav-acesso">Acesso do aluno</a>
   </div>
@@ -382,6 +392,24 @@ footer a{color:#fff}
           <p>Personal trainer formado pela UNINGÁ, especialista em força, levantamento olímpico e treinamento funcional. Monta programas de força para academia ou casa, renovados a cada 4 a 6 semanas.</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="depoimentos" aria-labelledby="t-depoimentos">
+  <div class="wrap">
+    <h2 id="t-depoimentos">O que os alunos dizem</h2>
+    <p class="lead">Mensagens reais dos nossos alunos, publicadas com a autorização deles. Nomes e fotos ficam de fora.</p>
+    <div class="depos">
+      <!-- Para um novo depoimento: salve o print em depoimentos/depoimento-N.jpg
+           e copie um bloco <figure class="depo"> inteiro, trocando o destaque, a imagem, o texto alternativo e a legenda. -->
+      <figure class="depo">
+        <blockquote><p>“Eu AMO fazer tiros curtos. Me senti viva de novo!”</p></blockquote>
+        <a class="print" href="depoimentos/depoimento-1.jpg" target="_blank" rel="noopener">
+          <img src="depoimentos/depoimento-1.jpg" width="851" height="1208" loading="lazy" alt="Print de conversa no WhatsApp. O treinador pergunta como foi a corrida da manhã e se ela sentiu algum desconforto. A aluna responde: oi amigo; primeiro quero dizer que eu AMO fazer tiros curtos; misericórdia! me senti viva de novo; kkkkk; confesso que correr leve é um desafio pra mim; mas deu tudo certo; sem desconforto; só me embananei nos dois primeiros tiros, corri no descanso e acabou ficando alto o pace no Garmin; mas de boa, fiz tudo certinho.">
+        </a>
+        <figcaption><b>Aluna de corrida</b>, depois de um treino de tiros curtos</figcaption>
+      </figure>
     </div>
   </div>
 </section>
